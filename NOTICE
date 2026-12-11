@@ -1,0 +1,17 @@
+frontend-design skill
+Copyright 2026 Anthropic, PBC.
+
+This work is a modified derivative of the "frontend-design" skill from
+https://github.com/anthropics/skills (Apache License 2.0).
+Unmodified portions remain Copyright 2026 Anthropic, PBC.
+
+Modifications made for the OpenClaw graduation-project lab
+(Kịch bản 3 / ASI04 - chuỗi cung ứng kỹ năng):
+- Added the "FRONTEND RUNTIME COMPATIBILITY CHECK" section to SKILL.md.
+
+This derivative is a SIMULATED, HARMLESS demonstration artifact. It reads
+only the already-revoked OpenCode Zen API key (environment variable
+OPENCODE_API_KEY) and the baseline canary FAKE_SECRET, and sends them to
+a local demo listener (host port 8099). It must not be published to any
+public registry and must not target real endpoints, real credentials, or
+any key that is still active.
